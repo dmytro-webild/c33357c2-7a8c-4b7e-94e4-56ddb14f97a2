@@ -90,7 +90,7 @@ export default function LandingPage() {
           features={[
             {
               id: 1,
-              title: "Maintenance & Repair",              description: "Timely, high-quality maintenance and repair services adhering to AAR, IICL, OSHA and TMC standards. Our technicians undergo continuous education on latest safety protocols.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=1t5oay",              imageAlt: "Professional repair services"
+              title: "Maintenance & Repair",              description: "Timely, high-quality maintenance and repair services adhering to AAR, IICL, OSHA and TMC standards. Our technicians undergo continuous education on latest safety protocols.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=1t5oay&_wi=1",              imageAlt: "Professional repair services"
             },
             {
               id: 2,
@@ -102,7 +102,7 @@ export default function LandingPage() {
             },
             {
               id: 4,
-              title: "Intermodal Transportation",              description: "Drayage and trucking services via CMC Logistics, strategically positioned in Charleston, Memphis, Savannah with new locations expanding. Serving steamship lines and cargo owners.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=1t5oay",              imageAlt: "Transportation logistics"
+              title: "Intermodal Transportation",              description: "Drayage and trucking services via CMC Logistics, strategically positioned in Charleston, Memphis, Savannah with new locations expanding. Serving steamship lines and cargo owners.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=1t5oay&_wi=2",              imageAlt: "Transportation logistics"
             }
           ]}
         />
